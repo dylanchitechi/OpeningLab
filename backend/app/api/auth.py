@@ -3,7 +3,7 @@ import app.schemas.auth
 
 router = APIRouter(prefix="/auth")
 
-@router.post("/auth/register")
+@router.post("/register")
 def register_user(data: app.schemas.auth.registration_request) -> app.schemas.auth.registration_response:
     print(data.username)
     print(data.email)
@@ -14,7 +14,7 @@ def register_user(data: app.schemas.auth.registration_request) -> app.schemas.au
         "user_id": 1
     }
 
-@router.post("/auth/login")
+@router.post("/login")
 def login_user(data: app.schemas.auth.login_request) -> app.schemas.auth.login_response:
     print(data.username)
     print(data.password)
